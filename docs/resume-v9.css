@@ -1,0 +1,66 @@
+:root{font-family:Arial,Helvetica,sans-serif;color:#263b3a;background:#e9efec;font-size:16px;line-height:1.45;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid #ca9a49;outline-offset:3px}
+.resume-toolbar{max-width:210mm;margin:0 auto;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.back-link{color:#176b5f;font-size:.9rem;font-weight:700}
+.toolbar-actions{display:flex;gap:14px;align-items:center}
+.format-note{font-size:.83rem;color:#5c706b}
+#print-resume{min-height:42px;border:1px solid #176b5f;background:#176b5f;color:white;border-radius:8px;padding:10px 17px;font-size:.9rem;font-weight:bold;cursor:pointer}
+#print-resume:hover{background:#10594f}
+.resume-document{width:210mm;min-height:297mm;margin:0 auto 32px;background:#fff;box-shadow:0 12px 40px rgba(31,67,55,.12);padding:12mm 14mm;color:#233b3a}
+.document-header{text-align:center;border-bottom:2px solid #266e62;padding-bottom:9px;margin-bottom:10px}
+.document-header h1{font-size:23pt;font-weight:780;letter-spacing:.075em;line-height:1.12;margin:0 0 4px;color:#153b37}
+.professional-title{font-size:12pt;font-weight:700;line-height:1.28;margin:0 0 5px;color:#267467}
+.contact-line{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px 8px;font-size:9.5pt;line-height:1.35;margin:0;overflow-wrap:anywhere;color:#445b58}
+.contact-line a{white-space:normal}
+.document-section{margin:0 0 9px}
+.document-section h2{font-size:10.7pt;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#176b5f;border-bottom:1px solid #c1d4cb;padding-bottom:3px;margin:0 0 5px;line-height:1.3}
+.document-section p,.document-section li,.document-section dl{font-size:9.7pt;line-height:1.35;margin:0}
+.entry-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:3px}
+.entry-heading h3{font-size:10.1pt;line-height:1.3;font-weight:750;margin:0;color:#203e3a}
+.company-name{color:#49655f;font-weight:650}
+.entry-meta{font-size:9pt;color:#56706a;white-space:nowrap}
+.document-section ul{margin:3px 0 0;padding-left:15px}
+.document-section li{padding-left:2px;margin-bottom:3px}
+.document-section li::marker{color:#267467}
+.project-block+.project-block{margin-top:7px}
+.document-section .project-client{font-size:9.1pt;color:#5a716c;margin:0 0 4px}
+.skills-list{display:grid;gap:2px}
+.skills-list div{display:block;line-height:1.35}
+.skills-list dt,.skills-list dd{display:inline;margin:0}
+.skills-list dt{font-weight:750;color:#254e48;margin-right:4px}
+.cert-list{display:grid;grid-template-columns:1fr 1fr;gap:3px 14px}
+.cert-list p{padding-left:9px;position:relative;font-size:9.3pt}
+.cert-list p:before{content:"";position:absolute;left:0;top:.54em;width:4px;height:4px;border-radius:50%;background:#267467}
+.education-section{margin-bottom:0}
+@media(max-width:830px){
+  .resume-toolbar{margin:0 16px}
+  .resume-document{width:calc(100% - 24px);min-height:0;margin:0 12px 20px;padding:26px 24px}
+}
+@media(max-width:500px){
+  .resume-toolbar{margin:0 12px;padding:12px 0}.format-note{display:none}
+  .resume-document{padding:22px 16px}
+  .document-header h1{font-size:19pt;letter-spacing:.03em}
+  .contact-line{flex-direction:column;gap:3px}.contact-line>span{display:none}
+  .entry-heading{gap:2px 9px}.cert-list{grid-template-columns:1fr}
+}
+@page{size:A4;margin:12mm 14mm}
+@media print{
+  html,body{background:white!important;margin:0!important;padding:0!important}
+  .resume-toolbar{display:none!important}
+  .resume-document{width:auto!important;min-height:0!important;margin:0!important;padding:0!important;box-shadow:none!important;max-width:none!important}
+  .document-header{break-after:avoid}
+  .document-section h2,.entry-heading{break-after:avoid}
+  .project-block,.education-section,.cert-list{break-inside:avoid}
+  .document-section li{break-inside:avoid}
+  .cert-list{grid-template-columns:1fr 1fr}
+  .contact-line{flex-direction:row;gap:3px 8px}
+  .contact-line>span{display:inline}
+  a{text-decoration:none!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
